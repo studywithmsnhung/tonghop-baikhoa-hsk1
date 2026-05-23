@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>课文 HSK 1 — Hội thoại Giáo trình Chuẩn HSK 1</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+    padding: 30px 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  h1 {
+    text-align: center;
+    font-size: 1.6em;
+    color: #1a3a6b;
+    margin-bottom: 4px;
+  }
+  .subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 0.95em;
+    margin-bottom: 32px;
+  }
+
+  /* BÀI */
+  .lesson {
+    margin-bottom: 40px;
+  }
+  .lesson-header {
+    background: #1a3a6b;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 10px 10px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .lesson-header .lesson-num {
+    font-size: 0.85em;
+    opacity: 0.85;
+    letter-spacing: 1px;
+  }
+  .lesson-header .lesson-title-zh {
+    font-size: 1.25em;
+    font-weight: bold;
+  }
+  .lesson-header .lesson-title-py {
+    font-size: 0.88em;
+    font-style: italic;
+    opacity: 0.88;
+  }
+  .lesson-header .lesson-title-vn {
+    font-size: 0.88em;
+    opacity: 0.82;
+  }
+
+  /* HỘI THOẠI */
+  .dialog-block {
+    background: #fff;
+    border-left: 4px solid #1a3a6b;
+    border-radius: 0 0 10px 10px;
+    padding: 18px 20px 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    margin-bottom: 2px;
+  }
+  .dialog-block + .dialog-block {
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+  .dialog-subtitle {
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #1a3a6b;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #e5e9f2;
+  }
+  .dialog-subtitle span {
+    color: #888;
+    font-weight: normal;
+    font-style: italic;
+  }
+
+  /* TURN */
+  .turn {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 14px;
+    align-items: flex-start;
+  }
+  .turn:last-child { margin-bottom: 0; }
+  .speaker {
+    min-width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.92em;
+    color: #fff;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .sp-a { background: #1a3a6b; }
+  .sp-b { background: #c0392b; }
+  .sp-c { background: #1a6b3a; }
+  .bubble {
+    background: #f0f4ff;
+    border-radius: 4px 12px 12px 12px;
+    padding: 10px 14px;
+    flex: 1;
+  }
+  .sp-b ~ .bubble { background: #fff5f5; }
+  .sp-c ~ .bubble { background: #f0fff4; }
+  .zh {
+    font-size: 1.08em;
+    font-weight: 600;
+    color: #1a3a6b;
+    margin-bottom: 2px;
+    line-height: 1.5;
+  }
+  .py {
+    font-size: 0.88em;
+    font-style: italic;
+    color: #6b4a1a;
+    margin-bottom: 2px;
+    line-height: 1.5;
+  }
+  .vn {
+    font-size: 0.88em;
+    color: #444;
+    line-height: 1.5;
+  }
+
+  .legend {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    font-size: 0.88em;
+    color: #555;
+  }
+  .legend-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 14px; height: 14px; border-radius: 50%; }
+
+  @media (max-width: 600px) {
+    .turn { gap: 8px; }
+    .bubble { padding: 8px 10px; }
+    .zh { font-size: 1em; }
+  }
+</style>
+</head>
+<body>
+
+<h1>📖 HỘI THOẠI GIÁO TRÌNH CHUẨN HSK 1</h1>
+<p class="subtitle">标准教程 HSK 1 · 课文 · Bài 3 → Bài 15</p>
+
+<div class="legend">
+  <div class="legend-item"><div class="dot" style="background:#1a3a6b"></div> Người nói A</div>
+  <div class="legend-item"><div class="dot" style="background:#c0392b"></div> Người nói B</div>
+  <div class="legend-item"><div class="dot" style="background:#1a6b3a"></div> Người nói C</div>
+</div>
+
+<!-- BÀI 3 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第三课 · BÀI 3</span>
+    <span class="lesson-title-zh">你叫什么名字？</span>
+    <span class="lesson-title-py">Nǐ jiào shénme míngzi?</span>
+    <span class="lesson-title-vn">Bạn tên gì?</span>
+  </div>
+
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 认识新朋友 <span>· Làm quen bạn mới</span></div>
+    <div class="turn">
+      <div class="speaker sp-a">A</div>
+      <div class="bubble">
+        <div class="zh">你好！我叫李月，你叫什么名字？</div>
+        <div class="py">Nǐ hǎo! Wǒ jiào Lǐ Yuè, nǐ jiào shénme míngzi?</div>
+        <div class="vn">Xin chào! Tôi tên là Lý Nguyệt, bạn tên gì?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="speaker sp-b">B</div>
+      <div class="bubble">
+        <div class="zh">你好！我叫王芳。</div>
+        <div class="py">Nǐ hǎo! Wǒ jiào Wáng Fāng.</div>
+        <div class="vn">Xin chào! Tôi tên là Vương Phương.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dialog-block" style="border-radius:10px; margin-top:10px;">
+    <div class="dialog-subtitle">课文二 — 在教室 <span>· Trong lớp học</span></div>
+    <div class="turn">
+      <div class="speaker sp-a">A</div>
+      <div class="bubble">
+        <div class="zh">你是老师吗？</div>
+        <div class="py">Nǐ shì lǎoshī ma?</div>
+        <div class="vn">Bạn có phải là giáo viên không?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="speaker sp-b">B</div>
+      <div class="bubble">
+        <div class="zh">不是，我不是老师，我是学生。</div>
+        <div class="py">Bù shì, wǒ bù shì lǎoshī, wǒ shì xuésheng.</div>
+        <div class="vn">Không, tôi không phải giáo viên, tôi là học sinh.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dialog-block" style="border-radius:10px; margin-top:10px;">
+    <div class="dialog-subtitle">课文三 — 在学校 <span>· Ở trường</span></div>
+    <div class="turn">
+      <div class="speaker sp-a">A</div>
+      <div class="bubble">
+        <div class="zh">你是中国人吗？</div>
+        <div class="py">Nǐ shì Zhōngguó rén ma?</div>
+        <div class="vn">Bạn là người Trung Quốc phải không?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="speaker sp-b">B</div>
+      <div class="bubble">
+        <div class="zh">不是，我是美国人。你是中国人吗？</div>
+        <div class="py">Bù shì, wǒ shì Měiguó rén. Nǐ shì Zhōngguó rén ma?</div>
+        <div class="vn">Không, tôi là người Mỹ. Còn bạn là người Trung Quốc không?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="speaker sp-a">A</div>
+      <div class="bubble">
+        <div class="zh">是，我是中国人。</div>
+        <div class="py">Shì, wǒ shì Zhōngguó rén.</div>
+        <div class="vn">Đúng, tôi là người Trung Quốc.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BÀI 4 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第四课 · BÀI 4</span>
+    <span class="lesson-title-zh">她是教我汉语的老师。</span>
+    <span class="lesson-title-py">Tā shì jiāo wǒ Hànyǔ de lǎoshī.</span>
+    <span class="lesson-title-vn">Cô ấy là giáo viên dạy tiếng Trung cho tôi.</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 介绍老师 <span>· Giới thiệu giáo viên</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">她是谁？</div><div class="py">Tā shì shéi?</div><div class="vn">Cô ấy là ai?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">她是我的汉语老师，她叫王老师。</div>
+      <div class="py">Tā shì wǒ de Hànyǔ lǎoshī, tā jiào Wáng lǎoshī.</div>
+      <div class="vn">Cô ấy là giáo viên tiếng Trung của tôi, tên cô là cô Vương.</div>
+    </div></div>
+  </div>
+  <div class="dialog-block" style="border-radius:10px; margin-top:10px;">
+    <div class="dialog-subtitle">课文二 — 介绍朋友 <span>· Giới thiệu bạn bè</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">那个人是谁？</div><div class="py">Nà ge rén shì shéi?</div><div class="vn">Người kia là ai?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">他是我朋友，他叫大卫，他是美国人。</div>
+      <div class="py">Tā shì wǒ péngyou, tā jiào Dàwèi, tā shì Měiguó rén.</div>
+      <div class="vn">Anh ấy là bạn tôi, tên là Đại Vệ, người Mỹ.</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">他是学生吗？</div><div class="py">Tā shì xuésheng ma?</div><div class="vn">Anh ấy có phải là học sinh không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">是的，他是我们的同学。</div>
+      <div class="py">Shì de, tā shì wǒmen de tóngxué.</div>
+      <div class="vn">Đúng vậy, anh ấy là bạn cùng lớp của chúng tôi.</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 5 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第五课 · BÀI 5</span>
+    <span class="lesson-title-zh">她女儿今年二十岁。</span>
+    <span class="lesson-title-py">Tā nǚ'ér jīnnián èrshí suì.</span>
+    <span class="lesson-title-vn">Con gái cô ấy năm nay 20 tuổi.</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 谈家庭 <span>· Nói về gia đình</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">你家有几口人？</div><div class="py">Nǐ jiā yǒu jǐ kǒu rén?</div><div class="vn">Gia đình bạn có mấy người?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">我家有四口人：爸爸、妈妈、哥哥和我。</div>
+      <div class="py">Wǒ jiā yǒu sì kǒu rén: bàba, māma, gēge hé wǒ.</div>
+      <div class="vn">Nhà tôi có bốn người: bố, mẹ, anh trai và tôi.</div>
+    </div></div>
+  </div>
+  <div class="dialog-block" style="border-radius:10px; margin-top:10px;">
+    <div class="dialog-subtitle">课文二 — 询问年龄 <span>· Hỏi tuổi</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">你今年多大了？</div><div class="py">Nǐ jīnnián duō dà le?</div><div class="vn">Năm nay bạn bao nhiêu tuổi rồi?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">我今年二十岁了。你呢？</div>
+      <div class="py">Wǒ jīnnián èrshí suì le. Nǐ ne?</div>
+      <div class="vn">Năm nay tôi 20 tuổi rồi. Còn bạn?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">我今年二十二岁。</div><div class="py">Wǒ jīnnián èrshí'èr suì.</div><div class="vn">Tôi năm nay 22 tuổi.</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 6 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第六课 · BÀI 6</span>
+    <span class="lesson-title-zh">我会说汉语。</span>
+    <span class="lesson-title-py">Wǒ huì shuō Hànyǔ.</span>
+    <span class="lesson-title-vn">Tôi biết nói tiếng Trung.</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 语言能力 <span>· Năng lực ngôn ngữ</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">你会说汉语吗？</div><div class="py">Nǐ huì shuō Hànyǔ ma?</div><div class="vn">Bạn có biết nói tiếng Trung không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">会，我会说一点儿汉语。你会说英语吗？</div>
+      <div class="py">Huì, wǒ huì shuō yīdiǎnr Hànyǔ. Nǐ huì shuō Yīngyǔ ma?</div>
+      <div class="vn">Biết, tôi biết nói một chút tiếng Trung. Còn bạn có biết nói tiếng Anh không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">我不会说英语，但是我会说法语。</div>
+      <div class="py">Wǒ bù huì shuō Yīngyǔ, dànshì wǒ huì shuō Fǎyǔ.</div>
+      <div class="vn">Tôi không biết tiếng Anh, nhưng tôi biết nói tiếng Pháp.</div>
+    </div></div>
+  </div>
+  <div class="dialog-block" style="border-radius:10px; margin-top:10px;">
+    <div class="dialog-subtitle">课文二 — 询问做法 <span>· Hỏi cách làm</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">这个字怎么写？</div><div class="py">Zhège zì zěnme xiě?</div><div class="vn">Chữ này viết thế nào?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">这个字这么写。你看，对吗？</div>
+      <div class="py">Zhège zì zhème xiě. Nǐ kàn, duì ma?</div>
+      <div class="vn">Chữ này viết như thế này. Bạn xem, đúng không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">对，谢谢你！</div><div class="py">Duì, xièxie nǐ!</div><div class="vn">Đúng rồi, cảm ơn bạn!</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 7 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第七课 · BÀI 7</span>
+    <span class="lesson-title-zh">今天几月几号？</span>
+    <span class="lesson-title-py">Jīntiān jǐ yuè jǐ hào?</span>
+    <span class="lesson-title-vn">Hôm nay là mấy tháng mấy?</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 询问日期 <span>· Hỏi ngày tháng</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">今天几月几号？</div><div class="py">Jīntiān jǐ yuè jǐ hào?</div><div class="vn">Hôm nay là mấy tháng mấy?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">今天九月一号。</div><div class="py">Jīntiān jiǔ yuè yī hào.</div><div class="vn">Hôm nay là mùng 1 tháng 9.</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">今天星期几？</div><div class="py">Jīntiān xīngqī jǐ?</div><div class="vn">Hôm nay là thứ mấy?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">今天星期三。</div><div class="py">Jīntiān xīngqī sān.</div><div class="vn">Hôm nay là thứ Tư.</div>
+    </div></div>
+  </div>
+  <div class="dialog-block" style="border-radius:10px; margin-top:10px;">
+    <div class="dialog-subtitle">课文二 — 约好时间 <span>· Hẹn giờ</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">你明天去图书馆吗？</div><div class="py">Nǐ míngtiān qù túshūguǎn ma?</div><div class="vn">Ngày mai bạn có đi thư viện không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">去，我去图书馆看书。你呢？</div>
+      <div class="py">Qù, wǒ qù túshūguǎn kàn shū. Nǐ ne?</div>
+      <div class="vn">Có, tôi đến thư viện để đọc sách. Còn bạn?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">我也去，我们一起去吧！</div>
+      <div class="py">Wǒ yě qù, wǒmen yīqǐ qù ba!</div>
+      <div class="vn">Tôi cũng đi, chúng ta cùng đi nhé!</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 8 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第八课 · BÀI 8</span>
+    <span class="lesson-title-zh">我想喝茶。</span>
+    <span class="lesson-title-py">Wǒ xiǎng hē chá.</span>
+    <span class="lesson-title-vn">Tôi muốn uống trà.</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 在餐厅点餐 <span>· Gọi đồ ở nhà hàng</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">您想喝点儿什么？</div><div class="py">Nín xiǎng hē diǎnr shénme?</div><div class="vn">Bạn muốn uống gì ạ?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">我想喝茶。这里有中国茶吗？</div>
+      <div class="py">Wǒ xiǎng hē chá. Zhèlǐ yǒu Zhōngguó chá ma?</div>
+      <div class="vn">Tôi muốn uống trà. Ở đây có trà Trung Quốc không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">有。还想要别的吗？</div><div class="py">Yǒu. Hái xiǎng yào bié de ma?</div><div class="vn">Có ạ. Bạn còn muốn gì nữa không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">还要一个苹果，多少钱？</div>
+      <div class="py">Hái yào yī ge píngguǒ, duōshao qián?</div>
+      <div class="vn">Thêm một quả táo, bao nhiêu tiền?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">一共六块五毛钱。</div><div class="py">Yīgòng liù kuài wǔ máo qián.</div><div class="vn">Tất cả là 6 tệ 5 hào.</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 9 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第九课 · BÀI 9</span>
+    <span class="lesson-title-zh">他儿子在哪儿工作？</span>
+    <span class="lesson-title-py">Tā érzi zài nǎr gōngzuò?</span>
+    <span class="lesson-title-vn">Con trai anh ấy làm việc ở đâu?</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 询问工作地点 <span>· Hỏi nơi làm việc</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">请问，你在哪儿工作？</div><div class="py">Qǐngwèn, nǐ zài nǎr gōngzuò?</div><div class="vn">Xin hỏi, bạn làm việc ở đâu?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">我在医院工作，我是医生。你呢？</div>
+      <div class="py">Wǒ zài yīyuàn gōngzuò, wǒ shì yīshēng. Nǐ ne?</div>
+      <div class="vn">Tôi làm việc ở bệnh viện, tôi là bác sĩ. Còn bạn?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">我在学校工作，我是老师。</div>
+      <div class="py">Wǒ zài xuéxiào gōngzuò, wǒ shì lǎoshī.</div>
+      <div class="vn">Tôi làm việc ở trường, tôi là giáo viên.</div>
+    </div></div>
+  </div>
+  <div class="dialog-block" style="border-radius:10px; margin-top:10px;">
+    <div class="dialog-subtitle">课文二 — 找东西 <span>· Tìm đồ vật</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">我的书在哪儿？</div><div class="py">Wǒ de shū zài nǎr?</div><div class="vn">Sách của tôi ở đâu nhỉ?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">你的书在桌子上面。</div><div class="py">Nǐ de shū zài zhuōzi shàngmiàn.</div><div class="vn">Sách của bạn ở trên bàn kìa.</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">我的笔呢？</div><div class="py">Wǒ de bǐ ne?</div><div class="vn">Còn bút của tôi thì sao?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">你的笔在椅子下面。</div><div class="py">Nǐ de bǐ zài yǐzi xiàmian.</div><div class="vn">Bút của bạn ở dưới ghế đó.</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 10 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第十课 · BÀI 10</span>
+    <span class="lesson-title-zh">我能坐这儿吗？</span>
+    <span class="lesson-title-py">Wǒ néng zuò zhèr ma?</span>
+    <span class="lesson-title-vn">Tôi có thể ngồi đây không?</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 在咖啡馆 <span>· Ở quán cà phê</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">你好！这儿有人吗？</div><div class="py">Nǐ hǎo! Zhèr yǒu rén ma?</div><div class="vn">Xin chào! Chỗ này có người không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">没有，请坐！</div><div class="py">Méiyǒu, qǐng zuò!</div><div class="vn">Không có, mời ngồi!</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">谢谢！我能坐这儿吗？</div><div class="py">Xièxie! Wǒ néng zuò zhèr ma?</div><div class="vn">Cảm ơn! Tôi có thể ngồi đây không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">能，请坐！桌子上有茶和水，请喝。</div>
+      <div class="py">Néng, qǐng zuò! Zhuōzi shàng yǒu chá hé shuǐ, qǐng hē.</div>
+      <div class="vn">Được, mời ngồi! Trên bàn có trà và nước, mời uống.</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 11 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第十一课 · BÀI 11</span>
+    <span class="lesson-title-zh">现在几点？</span>
+    <span class="lesson-title-py">Xiànzài jǐ diǎn?</span>
+    <span class="lesson-title-vn">Bây giờ là mấy giờ?</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 询问时间 <span>· Hỏi giờ</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">现在几点了？</div><div class="py">Xiànzài jǐ diǎn le?</div><div class="vn">Bây giờ là mấy giờ rồi?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">现在上午九点一刻。你几点去学校？</div>
+      <div class="py">Xiànzài shàngwǔ jiǔ diǎn yī kè. Nǐ jǐ diǎn qù xuéxiào?</div>
+      <div class="vn">Bây giờ là 9 giờ 15 phút sáng. Bạn mấy giờ đi học?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">我每天八点半去学校。</div>
+      <div class="py">Wǒ měitiān bā diǎn bàn qù xuéxiào.</div>
+      <div class="vn">Tôi mỗi ngày 8 giờ rưỡi đi học.</div>
+    </div></div>
+  </div>
+  <div class="dialog-block" style="border-radius:10px; margin-top:10px;">
+    <div class="dialog-subtitle">课文二 — 约时间 <span>· Hẹn giờ</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">你今天下午有时间吗？</div><div class="py">Nǐ jīntiān xiàwǔ yǒu shíjiān ma?</div><div class="vn">Chiều nay bạn có thời gian không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">有，下午几点？</div><div class="py">Yǒu, xiàwǔ jǐ diǎn?</div><div class="vn">Có, chiều mấy giờ?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">下午两点，怎么样？</div><div class="py">Xiàwǔ liǎng diǎn, zěnmeyàng?</div><div class="vn">2 giờ chiều, thế nào?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">好的，没问题。</div><div class="py">Hǎo de, méi wèntí.</div><div class="vn">Được, không vấn đề gì.</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 12 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第十二课 · BÀI 12</span>
+    <span class="lesson-title-zh">明天天气怎么样？</span>
+    <span class="lesson-title-py">Míngtiān tiānqì zěnmeyàng?</span>
+    <span class="lesson-title-vn">Ngày mai thời tiết thế nào?</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 谈天气 <span>· Nói về thời tiết</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">明天天气怎么样？</div><div class="py">Míngtiān tiānqì zěnmeyàng?</div><div class="vn">Ngày mai thời tiết thế nào?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">明天会下雨，太冷了！</div><div class="py">Míngtiān huì xià yǔ, tài lěng le!</div><div class="vn">Ngày mai sẽ mưa, lạnh quá!</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">真的吗？今天天气很好啊。</div><div class="py">Zhēn de ma? Jīntiān tiānqì hěn hǎo a.</div><div class="vn">Thật không? Hôm nay thời tiết rất đẹp mà.</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">是啊，但是明天会变。</div><div class="py">Shì a, dànshì míngtiān huì biàn.</div><div class="vn">Đúng vậy, nhưng ngày mai sẽ thay đổi.</div>
+    </div></div>
+  </div>
+  <div class="dialog-block" style="border-radius:10px; margin-top:10px;">
+    <div class="dialog-subtitle">课文二 — 问身体状况 <span>· Hỏi sức khỏe</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">你今天身体怎么样？</div><div class="py">Nǐ jīntiān shēntǐ zěnmeyàng?</div><div class="vn">Sức khỏe của bạn hôm nay thế nào?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">不太好，我有点儿冷。</div><div class="py">Bù tài hǎo, wǒ yǒu diǎnr lěng.</div><div class="vn">Không tốt lắm, tôi thấy hơi lạnh.</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">你多穿一件衣服吧！</div><div class="py">Nǐ duō chuān yī jiàn yīfu ba!</div><div class="vn">Bạn mặc thêm một cái áo vào nhé!</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 13 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第十三课 · BÀI 13</span>
+    <span class="lesson-title-zh">他在学做中国菜呢。</span>
+    <span class="lesson-title-py">Tā zài xué zuò Zhōngguó cài ne.</span>
+    <span class="lesson-title-vn">Anh ấy đang học làm món ăn Trung Quốc.</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 打电话 <span>· Gọi điện thoại</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">喂，你好！大卫在吗？</div><div class="py">Wéi, nǐ hǎo! Dàwèi zài ma?</div><div class="vn">A lô, xin chào! Đại Vệ có ở nhà không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">他在，你等一下。</div><div class="py">Tā zài, nǐ děng yīxià.</div><div class="vn">Anh ấy có đây, bạn đợi một chút.</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-c">C</div><div class="bubble">
+      <div class="zh">喂，我是大卫。</div><div class="py">Wéi, wǒ shì Dàwèi.</div><div class="vn">A lô, tôi là Đại Vệ đây.</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">大卫，你在做什么呢？</div><div class="py">Dàwèi, nǐ zài zuò shénme ne?</div><div class="vn">Đại Vệ, bạn đang làm gì vậy?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-c">C</div><div class="bubble">
+      <div class="zh">我在学做中国菜呢！你是坐出租车来的吗？</div>
+      <div class="py">Wǒ zài xué zuò Zhōngguó cài ne! Nǐ shì zuò chūzūchē lái de ma?</div>
+      <div class="vn">Tôi đang học làm món ăn Trung Quốc! Bạn đến bằng taxi à?</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 14 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第十四课 · BÀI 14</span>
+    <span class="lesson-title-zh">她买了不少衣服。</span>
+    <span class="lesson-title-py">Tā mǎile bù shǎo yīfu.</span>
+    <span class="lesson-title-vn">Cô ấy đã mua khá nhiều quần áo.</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 购物之后 <span>· Sau khi mua sắm</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">你去哪儿了？买了什么？</div><div class="py">Nǐ qù nǎr le? Mǎile shénme?</div><div class="vn">Bạn đi đâu về? Mua gì vậy?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">我去商店了，买了很多衣服。你看，漂亮吗？</div>
+      <div class="py">Wǒ qù shāngdiàn le, mǎile hěn duō yīfu. Nǐ kàn, piàoliang ma?</div>
+      <div class="vn">Tôi vừa đi cửa hàng, mua nhiều quần áo lắm. Bạn xem, đẹp không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">太漂亮了！这些都是你的吗？</div>
+      <div class="py">Tài piàoliang le! Zhèxiē dōu shì nǐ de ma?</div>
+      <div class="vn">Đẹp quá! Những cái này đều của bạn à?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">都是啊，我也给妈妈买了一件。</div>
+      <div class="py">Dōu shì a, wǒ yě gěi māma mǎile yī jiàn.</div>
+      <div class="vn">Đều của tôi chứ, tôi cũng mua cho mẹ một cái nữa.</div>
+    </div></div>
+  </div>
+</div>
+
+<!-- BÀI 15 -->
+<div class="lesson">
+  <div class="lesson-header">
+    <span class="lesson-num">第十五课 · BÀI 15</span>
+    <span class="lesson-title-zh">我是坐飞机来的。</span>
+    <span class="lesson-title-py">Wǒ shì zuò fēijī lái de.</span>
+    <span class="lesson-title-vn">Tôi đến bằng máy bay.</span>
+  </div>
+  <div class="dialog-block">
+    <div class="dialog-subtitle">课文一 — 认识新朋友 <span>· Làm quen</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">很高兴认识您！李小姐。</div>
+      <div class="py">Hěn gāoxìng rènshi nín! Lǐ xiǎojiě.</div>
+      <div class="vn">Rất vui được quen biết cô! Cô Lý.</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">认识你我也很高兴！</div>
+      <div class="py">Rènshi nǐ wǒ yě hěn gāoxìng!</div>
+      <div class="vn">Tôi cũng rất vui được quen biết bạn!</div>
+    </div></div>
+  </div>
+  <div class="dialog-block" style="border-radius:10px; margin-top:10px;">
+    <div class="dialog-subtitle">课文二 — 谈来京方式 <span>· Cách đến Bắc Kinh</span></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">听张先生说，您是坐飞机来北京的？</div>
+      <div class="py">Tīng Zhāng xiānsheng shuō, nín shì zuò fēijī lái Běijīng de?</div>
+      <div class="vn">Tôi nghe ông Trương nói, cô đến Bắc Kinh bằng máy bay phải không?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">是的，我是坐飞机来的。</div>
+      <div class="py">Shì de, wǒ shì zuò fēijī lái de.</div>
+      <div class="vn">Đúng vậy, tôi đến bằng máy bay.</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-a">A</div><div class="bubble">
+      <div class="zh">您是什么时候来的？</div>
+      <div class="py">Nín shì shénme shíhou lái de?</div>
+      <div class="vn">Cô đến vào lúc nào?</div>
+    </div></div>
+    <div class="turn"><div class="speaker sp-b">B</div><div class="bubble">
+      <div class="zh">我是昨天上午来的。今天是二〇一五年三月二十号，星期五。</div>
+      <div class="py">Wǒ shì zuótiān shàngwǔ lái de. Jīntiān shì èrlíngyīwǔ nián sān yuè èrshí hào, xīngqī wǔ.</div>
+      <div class="vn">Tôi đến vào sáng hôm qua. Hôm nay là ngày 20 tháng 3 năm 2015, thứ Sáu.</div>
+    </div></div>
+  </div>
+</div>
+
+</body>
+</html>
